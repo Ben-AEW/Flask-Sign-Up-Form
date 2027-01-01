@@ -6,10 +6,6 @@ from flask_sqlalchemy import SQLAlchemy
 from sqlalchemy.exc import IntegrityError
 from werkzeug.security import generate_password_hash
 
-# 1. Look specifically in the exact folder where app.py lives
-folder = Path(__file__).parent
-print('Files in this folder:', [f.name for f in folder.iterdir()])
-
 load_dotenv(dotenv_path=folder / '.env')
 
 app = Flask(__name__)
