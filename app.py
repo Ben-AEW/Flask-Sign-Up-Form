@@ -25,7 +25,7 @@ class User(db.Model):
 
   user_id = db.Column(db.Integer, primary_key=True)
   username = db.Column(db.Text, unique=True, nullable=False)
-  email = db.Column(db.Text, unique=True, nunable=False)
+  email = db.Column(db.Text, unique=True, nullable=False)
   hashed_password = db.Column(db.Text, nullable=False)
   creation_date = db.Column(db.Date, server_default=db.func.current_date())
 
