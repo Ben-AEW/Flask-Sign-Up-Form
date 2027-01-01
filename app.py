@@ -31,7 +31,7 @@ class User(db.Model):
 
   user_id = db.Column(db.Integer, primary_key=True)
   username = db.Column(db.Text, unique=True, nullable=False)
-    email = db.Column(db.Text, unique=True, nunable=False)
+  email = db.Column(db.Text, unique=True, nunable=False)
   hashed_password = db.Column(db.Text, nullable=False)
   creation_date = db.Column(db.Date, server_default=db.func.current_date())
 
@@ -42,7 +42,7 @@ class User(db.Model):
 def signup():
   if request.method == 'POST':
     username = request.form.get('username')
-      email = request.form.get('email')
+    email = request.form.get('email')
     password = request.form.get('password')
 
     # Scramble the password before sending it to Neon
