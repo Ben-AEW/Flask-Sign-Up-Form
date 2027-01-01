@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Sign Up Form</title>
+</head>
+<body class="grid place-items-center min-h-screen font-mono bg-amber-50 dark:bg-neutral-800 text-neutral-600 dark:text-white overflow-x-hidden">
+
+    <div class="bg-white dark:bg-neutral-900 rounded-md w-[min(80%,500px)] overflow-hidden shadow-xl">
+
+        <h1 class="px-5 pt-5 font-bold text-3xl text-center">Code Breaker Sign Up</h1>
+    
+        <form action="" method="POST" class="grid gap-5 p-5">
+            <div class="grid">
+                <label for="username" class="font-bold text-lg">Username:</label>
+                <input type="text" name="username" class="p-2 bg-amber-50 dark:bg-neutral-700 rounded-md focus:outline-none focus:outline-green-600" required>
+            </div>
+            <div class="grid">
+                <label for="email" class="font-bold text-lg">Email:</label>
+                <input type="email" name="email" class="p-2 bg-amber-50 dark:bg-neutral-700 rounded-md focus:outline-none focus:outline-green-600" required>
+            </div>
+            <div class="grid">
+                <label for="password" class="font-bold text-lg">Password:</label>
+                <input id="password" type="password" name="password" class="p-2 bg-amber-50 dark:bg-neutral-700 rounded-md focus:outline-none focus:outline-green-600" required>
+            </div>
+
+            <button id="submit_btn" class="mt-5 font-bold text-lg px-6 py-2 rounded-md bg-green-600 w-full">Submit</button>
+        </form>
+    </div> 
+    
+    <script src="static/main.js"><script>
+    
+</body>
+</html>
