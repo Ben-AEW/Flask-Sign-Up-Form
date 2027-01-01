@@ -49,7 +49,7 @@ def signup():
     pw_hash = generate_password_hash(password)
 
     # user_id and creation_date are handled automatically by your table defaults
-    new_user = User(username=username, hashed_password=pw_hash)
+    new_user = User(username=username, email=email, hashed_password=pw_hash)
 
     try:
       db.session.add(new_user)
